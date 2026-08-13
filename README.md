@@ -1,5 +1,11 @@
-# 💫 About Me:
-<h1>Hi👋 I am Shashank H U</h1> 
+
+# 👋 Hi, I'm Shashank H U
+
+**Software Developer | AI/ML Learner | Open Source Contributor**
+
+I'm a Computer Science Engineering student at Malnad College of Engineering, interested in software development, DSA, AI/ML, and open source.
+
+🌐 **Portfolio:** https://shashankhu.dev 
 
 <svg width="626" height="159" viewBox="0 0 626 159" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect x="26" y="24" width="600" height="135" rx="5" fill="white"/>
