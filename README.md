@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm Shashank H U
+# 👋 Hi, I'm Shashank H U.
 
 **Software Developer | AI/ML Learner | Open Source Contributor**
 
