@@ -3,7 +3,7 @@
 
 **Software Developer | AI/ML Learner | Open Source Contributor**
 
-I'm a Computer Science Engineering student at Malnad College of Engineering, interested in software development, DSA, AI/ML, and open source.
+I'm a Engineering student at Malnad College of Engineering, interested in software development, DSA, AI/ML, and open source.
 
 🌐 **Portfolio:** https://shashankhu.dev 
 
